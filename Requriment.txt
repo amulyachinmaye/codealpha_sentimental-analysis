@@ -1,0 +1,7 @@
+pandas
+matplotlib
+wordcloud
+textblob
+nrclex
+requests
+nltk
